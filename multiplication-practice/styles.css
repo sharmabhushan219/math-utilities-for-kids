@@ -1,0 +1,51 @@
+body {
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  color: #24312b;
+}
+
+.practice {
+  max-width: 420px;
+  margin: 40px auto;
+}
+
+.title {
+  color: #348a42;
+}
+
+.question {
+  margin: 24px 0;
+  color: rgb(18, 79, 58);
+  font-size: xx-large;
+  font-weight: 700;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.answer-row {
+  display: flex;
+  gap: 8px;
+}
+
+input,
+button {
+  padding: 10px 12px;
+  font: inherit;
+}
+
+input {
+  min-width: 0;
+  flex: 1;
+}
+
+button {
+  cursor: pointer;
+}
+
+#feedback {
+  min-height: 1.5em;
+  font-weight: 600;
+}

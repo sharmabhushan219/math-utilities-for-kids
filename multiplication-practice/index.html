@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Multiplication Practice</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="practice">
+      <h1 class="title">Multiplication Practice</h1>
+      <p id="question" class="question" aria-live="polite"></p>
+      <form id="answerForm">
+        <label for="answer">Your answer</label>
+        <div class="answer-row">
+          <input id="answer" name="answer" type="number" step="1" required autocomplete="off" />
+          <button type="submit">Check</button>
+        </div>
+      </form>
+      <p id="feedback" aria-live="polite"></p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
